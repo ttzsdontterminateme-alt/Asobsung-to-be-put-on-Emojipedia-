@@ -1,10 +1,10 @@
-# Previewmoji
+# Asobsung
 
 An open-source custom vector emoji design set created in Scratch/TurboWarp.
 
 ## 🎨 About the Set
 * **Creator:** Preview12800/TTZSadminacc
-* **Vendor Name:** Previewmoji
+* **Vendor Name:** Asobsung
 * **Format:** Scalable Vector Graphics (`.svg`)
 * **Unicode Coverage:** Emoji 1.0 – 18.0 (In Progress)
 
